@@ -19,6 +19,11 @@ CONFIG_PATH = PROJECT_ROOT / "config" / "sys_info.json"
 IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 IMAGE_WIDTH = 1920
 IMAGE_HEIGHT = 1080
+MANUAL_LABEL_OVERRIDES = {
+    "market_idle_0009.png": [
+        ("inventory_screen", (0, 0, IMAGE_WIDTH, IMAGE_HEIGHT)),
+    ],
+}
 
 
 def load_json(path: Path) -> dict:
@@ -122,6 +127,8 @@ def main() -> int:
     top_navigation_region = region_from_ratios(ai_regions["top_navigation_region"]["window"])
     market_header_region = region_from_ratios(ai_regions["market_header_region"]["window"])
     left_category_region = region_from_ratios(ai_regions["left_category_region"]["window"])
+    market_tabs_region = (0, 40, 760, 180)
+    inventory_screen_bbox = clamp_bbox((0, 0, IMAGE_WIDTH, IMAGE_HEIGHT))
     item_name_bbox = clamp_bbox(
         (
             int(IMAGE_WIDTH * item_name_region["left"]),
@@ -146,10 +153,10 @@ def main() -> int:
             (imread_unicode(PROJECT_ROOT / "img" / "jiaoyihang.png"), 0.65, top_navigation_region),
         ],
         "market_on": [
-            (imread_unicode(PROJECT_ROOT / "img" / "market_on.png"), 0.60, market_header_region),
+            (imread_unicode(PROJECT_ROOT / "img" / "market_on.png"), 0.60, market_tabs_region),
         ],
         "buy_tab": [
-            (imread_unicode(PROJECT_ROOT / "img" / "buy_menu.png"), 0.65, market_header_region),
+            (imread_unicode(PROJECT_ROOT / "img" / "buy_menu.png"), 0.90, market_tabs_region),
         ],
         "ammo_menu": [
             (imread_unicode(PROJECT_ROOT / "img" / "danyao.png"), 0.60, left_category_region),
@@ -185,7 +192,9 @@ def main() -> int:
         if prefix == "market_entry":
             target_classes = ["market_entry"]
         elif prefix == "market_idle":
-            target_classes = ["market_on"]
+            target_classes = ["buy_tab"]
+        elif prefix == "inventory_screen":
+            target_classes = []
         elif prefix == "inventory_full":
             target_classes = ["inventory_full"]
         else:
@@ -202,6 +211,11 @@ def main() -> int:
         if prefix == "market_scene":
             detections.append(("item_name_box", item_name_bbox))
             detections.append(("price_box", price_box_bbox))
+        elif prefix == "inventory_screen":
+            detections.append(("inventory_screen", inventory_screen_bbox))
+
+        for class_name, bbox in MANUAL_LABEL_OVERRIDES.get(image_path.name, []):
+            detections.append((class_name, clamp_bbox(bbox)))
 
         unique_detections: list[tuple[str, tuple[int, int, int, int]]] = []
         seen_keys: set[tuple[str, tuple[int, int, int, int]]] = set()

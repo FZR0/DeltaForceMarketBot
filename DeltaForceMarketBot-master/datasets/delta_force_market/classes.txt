@@ -6,3 +6,4 @@ inventory_full
 category_9x19mm
 item_name_box
 price_box
+inventory_screen

@@ -35,6 +35,7 @@
 - `buy_tab`
 - `ammo_menu`
 - `inventory_full`
+- `inventory_screen`
 - `9x19mm`
 - `9x19mm RIP`
 - 其他你想買賣的子彈類別與商品

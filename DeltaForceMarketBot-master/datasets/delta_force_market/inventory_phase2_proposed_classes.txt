@@ -1,0 +1,7 @@
+inventory_screen
+inventory_category_selected
+inventory_category_name_region
+inventory_grid_cell
+inventory_item_name_region
+hafu_coin_icon
+hafu_coin_value_region

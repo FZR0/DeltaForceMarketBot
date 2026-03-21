@@ -1,0 +1,13 @@
+path: C:/Users/Rya93/OneDrive/桌面/DeltaForceMarketBot-master/DeltaForceMarketBot-master/datasets/delta_force_market/prepared_yolo
+train: images/train
+val: images/val
+names:
+  0: "market_entry"
+  1: "market_on"
+  2: "buy_tab"
+  3: "ammo_menu"
+  4: "inventory_full"
+  5: "category_9x19mm"
+  6: "item_name_box"
+  7: "price_box"
+  8: "inventory_screen"

@@ -24,11 +24,12 @@ CREATE_NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 DEFAULT_SETTINGS = {
     "dataset_root": str(BASE_DIR / "datasets" / "delta_force_market"),
-    "class_names": "market_entry, market_on, buy_tab, ammo_menu, inventory_full, 9x19mm, 9x19mm RIP",
+    "class_names": "market_entry, market_on, buy_tab, ammo_menu, inventory_full, category_9x19mm, item_name_box, price_box, inventory_screen",
     "base_model": "yolov8n.pt",
     "epochs": "100",
     "imgsz": "960",
     "batch": "16",
+    "workers": "0" if os.name == "nt" else "8",
     "device": "",
     "project": str(BASE_DIR / "runs" / "yolo"),
     "run_name": "",
@@ -84,6 +85,7 @@ class YoloTrainerApp:
         self.epochs_var = tk.StringVar(value=settings["epochs"])
         self.imgsz_var = tk.StringVar(value=settings["imgsz"])
         self.batch_var = tk.StringVar(value=settings["batch"])
+        self.workers_var = tk.StringVar(value=settings["workers"])
         self.device_var = tk.StringVar(value=settings["device"])
         self.project_var = tk.StringVar(value=settings["project"])
         self.run_name_var = tk.StringVar(value=settings["run_name"])
@@ -132,9 +134,10 @@ class YoloTrainerApp:
         self.add_simple_row(form_frame, 5, "Epochs", self.epochs_var, 0)
         self.add_simple_row(form_frame, 5, "影像尺寸", self.imgsz_var, 2)
         self.add_simple_row(form_frame, 6, "Batch", self.batch_var, 0)
-        self.add_simple_row(form_frame, 6, "驗證比例", self.val_ratio_var, 2)
-        self.add_simple_row(form_frame, 7, "Device", self.device_var, 0)
-        self.add_simple_row(form_frame, 7, "Run 名稱", self.run_name_var, 2)
+        self.add_simple_row(form_frame, 6, "Workers", self.workers_var, 2)
+        self.add_simple_row(form_frame, 7, "驗證比例", self.val_ratio_var, 0)
+        self.add_simple_row(form_frame, 7, "Device", self.device_var, 2)
+        self.add_simple_row(form_frame, 8, "Run 名稱", self.run_name_var, 0)
 
         control_frame = ttk.Frame(main_frame)
         control_frame.pack(fill="x", pady=(12, 10))
@@ -253,6 +256,7 @@ class YoloTrainerApp:
             "epochs": self.epochs_var.get().strip(),
             "imgsz": self.imgsz_var.get().strip(),
             "batch": self.batch_var.get().strip(),
+            "workers": self.workers_var.get().strip(),
             "device": self.device_var.get().strip(),
             "project": self.project_var.get().strip(),
             "run_name": self.run_name_var.get().strip(),
@@ -271,6 +275,7 @@ class YoloTrainerApp:
             "--epochs", settings["epochs"] or "100",
             "--imgsz", settings["imgsz"] or "960",
             "--batch", settings["batch"] or "16",
+            "--workers", settings["workers"] or DEFAULT_SETTINGS["workers"],
             "--device", settings["device"],
             "--project", settings["project"],
             "--run-name", settings["run_name"],

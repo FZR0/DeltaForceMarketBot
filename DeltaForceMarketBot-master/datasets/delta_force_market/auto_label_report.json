@@ -1,8 +1,11 @@
 {
-  "image_count": 400,
+  "image_count": 462,
   "class_summary": {
-    "inventory_full": 27,
+    "inventory_full": 28,
+    "inventory_screen": 63,
     "market_entry": 88,
+    "buy_tab": 283,
+    "market_on": 256,
     "ammo_menu": 256,
     "item_name_box": 256,
     "price_box": 256,
@@ -68,8 +71,10 @@
     {
       "image": "inventory_full_0008.png",
       "prefix": "inventory_full",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "inventory_full"
+      ]
     },
     {
       "image": "inventory_full_0009.png",
@@ -229,6 +234,502 @@
       "label_count": 1,
       "classes": [
         "inventory_full"
+      ]
+    },
+    {
+      "image": "inventory_screen_0001.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0002.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0003.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0004.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0005.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0006.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0007.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0008.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0009.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0010.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0011.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0012.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0013.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0014.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0015.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0016.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0017.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0018.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0019.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0020.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0021.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0022.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0023.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0024.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0025.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0026.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0027.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0028.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0029.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0030.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0031.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0032.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0033.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0034.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0035.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0036.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0037.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0038.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0039.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0040.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0041.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0042.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0043.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0044.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0045.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0046.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0047.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0048.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0049.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0050.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0051.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0052.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0053.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0054.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0055.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0056.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0057.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0058.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0059.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0060.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0061.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
+    },
+    {
+      "image": "inventory_screen_0062.png",
+      "prefix": "inventory_screen",
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
       ]
     },
     {
@@ -938,176 +1439,234 @@
     {
       "image": "market_idle_0001.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0002.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0003.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0004.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0005.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0006.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0007.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0008.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0009.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "inventory_screen"
+      ]
     },
     {
       "image": "market_idle_0010.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0011.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0012.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0013.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0014.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0015.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0016.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0017.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0018.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0019.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0020.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0021.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0022.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0023.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0024.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0025.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0026.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0027.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_idle_0028.png",
       "prefix": "market_idle",
-      "label_count": 0,
-      "classes": []
+      "label_count": 1,
+      "classes": [
+        "buy_tab"
+      ]
     },
     {
       "image": "market_scene_0001.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1116,8 +1675,10 @@
     {
       "image": "market_scene_0002.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1126,8 +1687,10 @@
     {
       "image": "market_scene_0003.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1136,8 +1699,10 @@
     {
       "image": "market_scene_0004.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1146,8 +1711,10 @@
     {
       "image": "market_scene_0005.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1156,8 +1723,10 @@
     {
       "image": "market_scene_0006.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1166,8 +1735,10 @@
     {
       "image": "market_scene_0007.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1176,8 +1747,10 @@
     {
       "image": "market_scene_0008.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1187,8 +1760,10 @@
     {
       "image": "market_scene_0009.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1198,8 +1773,10 @@
     {
       "image": "market_scene_0010.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1209,8 +1786,10 @@
     {
       "image": "market_scene_0011.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1220,8 +1799,10 @@
     {
       "image": "market_scene_0012.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1231,8 +1812,10 @@
     {
       "image": "market_scene_0013.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1242,8 +1825,10 @@
     {
       "image": "market_scene_0014.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1253,8 +1838,10 @@
     {
       "image": "market_scene_0015.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1264,8 +1851,10 @@
     {
       "image": "market_scene_0016.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1275,8 +1864,10 @@
     {
       "image": "market_scene_0017.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1286,8 +1877,10 @@
     {
       "image": "market_scene_0018.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1297,8 +1890,10 @@
     {
       "image": "market_scene_0019.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1308,8 +1903,10 @@
     {
       "image": "market_scene_0020.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1319,8 +1916,10 @@
     {
       "image": "market_scene_0021.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1330,8 +1929,10 @@
     {
       "image": "market_scene_0022.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1341,8 +1942,10 @@
     {
       "image": "market_scene_0023.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1352,8 +1955,10 @@
     {
       "image": "market_scene_0024.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1363,8 +1968,10 @@
     {
       "image": "market_scene_0025.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1374,8 +1981,10 @@
     {
       "image": "market_scene_0026.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1385,8 +1994,10 @@
     {
       "image": "market_scene_0027.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1396,8 +2007,10 @@
     {
       "image": "market_scene_0028.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1407,8 +2020,10 @@
     {
       "image": "market_scene_0029.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1418,8 +2033,10 @@
     {
       "image": "market_scene_0030.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1429,8 +2046,10 @@
     {
       "image": "market_scene_0031.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1440,8 +2059,10 @@
     {
       "image": "market_scene_0032.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1451,8 +2072,10 @@
     {
       "image": "market_scene_0033.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -1462,8 +2085,10 @@
     {
       "image": "market_scene_0034.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1472,8 +2097,10 @@
     {
       "image": "market_scene_0035.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1482,8 +2109,10 @@
     {
       "image": "market_scene_0036.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1492,8 +2121,10 @@
     {
       "image": "market_scene_0037.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1502,8 +2133,10 @@
     {
       "image": "market_scene_0038.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1512,8 +2145,10 @@
     {
       "image": "market_scene_0039.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1522,8 +2157,10 @@
     {
       "image": "market_scene_0040.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1532,8 +2169,10 @@
     {
       "image": "market_scene_0041.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1542,8 +2181,10 @@
     {
       "image": "market_scene_0042.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1552,8 +2193,10 @@
     {
       "image": "market_scene_0043.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1562,8 +2205,10 @@
     {
       "image": "market_scene_0044.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1572,8 +2217,10 @@
     {
       "image": "market_scene_0045.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1582,8 +2229,10 @@
     {
       "image": "market_scene_0046.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1592,8 +2241,10 @@
     {
       "image": "market_scene_0047.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1602,8 +2253,10 @@
     {
       "image": "market_scene_0048.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1612,8 +2265,10 @@
     {
       "image": "market_scene_0049.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1622,8 +2277,10 @@
     {
       "image": "market_scene_0050.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1632,8 +2289,10 @@
     {
       "image": "market_scene_0051.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1642,8 +2301,10 @@
     {
       "image": "market_scene_0052.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1652,8 +2313,10 @@
     {
       "image": "market_scene_0053.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1662,8 +2325,10 @@
     {
       "image": "market_scene_0054.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1672,8 +2337,10 @@
     {
       "image": "market_scene_0055.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1682,8 +2349,10 @@
     {
       "image": "market_scene_0056.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1692,8 +2361,10 @@
     {
       "image": "market_scene_0057.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1702,8 +2373,10 @@
     {
       "image": "market_scene_0058.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1712,8 +2385,10 @@
     {
       "image": "market_scene_0059.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1722,8 +2397,10 @@
     {
       "image": "market_scene_0060.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1732,8 +2409,10 @@
     {
       "image": "market_scene_0061.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1742,8 +2421,10 @@
     {
       "image": "market_scene_0062.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1752,8 +2433,10 @@
     {
       "image": "market_scene_0063.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1762,8 +2445,10 @@
     {
       "image": "market_scene_0064.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1772,8 +2457,10 @@
     {
       "image": "market_scene_0065.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1782,8 +2469,10 @@
     {
       "image": "market_scene_0066.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1792,8 +2481,10 @@
     {
       "image": "market_scene_0067.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1802,8 +2493,10 @@
     {
       "image": "market_scene_0068.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1812,8 +2505,10 @@
     {
       "image": "market_scene_0069.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1822,8 +2517,10 @@
     {
       "image": "market_scene_0070.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1832,8 +2529,10 @@
     {
       "image": "market_scene_0071.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1842,8 +2541,10 @@
     {
       "image": "market_scene_0072.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1852,8 +2553,10 @@
     {
       "image": "market_scene_0073.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1862,8 +2565,10 @@
     {
       "image": "market_scene_0074.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1872,8 +2577,10 @@
     {
       "image": "market_scene_0075.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1882,8 +2589,10 @@
     {
       "image": "market_scene_0076.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1892,8 +2601,10 @@
     {
       "image": "market_scene_0077.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1902,8 +2613,10 @@
     {
       "image": "market_scene_0078.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1912,8 +2625,10 @@
     {
       "image": "market_scene_0079.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1922,8 +2637,10 @@
     {
       "image": "market_scene_0080.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1932,8 +2649,10 @@
     {
       "image": "market_scene_0081.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1942,8 +2661,10 @@
     {
       "image": "market_scene_0082.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1952,8 +2673,10 @@
     {
       "image": "market_scene_0083.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1962,8 +2685,10 @@
     {
       "image": "market_scene_0084.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1972,8 +2697,10 @@
     {
       "image": "market_scene_0085.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1982,8 +2709,10 @@
     {
       "image": "market_scene_0086.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -1992,8 +2721,10 @@
     {
       "image": "market_scene_0087.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2002,8 +2733,10 @@
     {
       "image": "market_scene_0088.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2012,8 +2745,10 @@
     {
       "image": "market_scene_0089.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2022,8 +2757,10 @@
     {
       "image": "market_scene_0090.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2032,8 +2769,10 @@
     {
       "image": "market_scene_0091.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2042,8 +2781,10 @@
     {
       "image": "market_scene_0092.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2052,8 +2793,10 @@
     {
       "image": "market_scene_0093.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2062,8 +2805,10 @@
     {
       "image": "market_scene_0094.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2072,8 +2817,10 @@
     {
       "image": "market_scene_0095.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2082,8 +2829,10 @@
     {
       "image": "market_scene_0096.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2092,8 +2841,10 @@
     {
       "image": "market_scene_0097.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2102,8 +2853,10 @@
     {
       "image": "market_scene_0098.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2112,8 +2865,10 @@
     {
       "image": "market_scene_0099.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2122,8 +2877,10 @@
     {
       "image": "market_scene_0100.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2132,8 +2889,10 @@
     {
       "image": "market_scene_0101.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2142,8 +2901,10 @@
     {
       "image": "market_scene_0102.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2152,8 +2913,10 @@
     {
       "image": "market_scene_0103.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2162,8 +2925,10 @@
     {
       "image": "market_scene_0104.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2172,8 +2937,10 @@
     {
       "image": "market_scene_0105.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2182,8 +2949,10 @@
     {
       "image": "market_scene_0106.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2192,8 +2961,10 @@
     {
       "image": "market_scene_0107.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2202,8 +2973,10 @@
     {
       "image": "market_scene_0108.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2212,8 +2985,10 @@
     {
       "image": "market_scene_0109.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2222,8 +2997,10 @@
     {
       "image": "market_scene_0110.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2232,8 +3009,10 @@
     {
       "image": "market_scene_0111.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2242,8 +3021,10 @@
     {
       "image": "market_scene_0112.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2252,8 +3033,10 @@
     {
       "image": "market_scene_0113.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2262,8 +3045,10 @@
     {
       "image": "market_scene_0114.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2272,8 +3057,10 @@
     {
       "image": "market_scene_0115.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2282,8 +3069,10 @@
     {
       "image": "market_scene_0116.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2292,8 +3081,10 @@
     {
       "image": "market_scene_0117.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2302,8 +3093,10 @@
     {
       "image": "market_scene_0118.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2312,8 +3105,10 @@
     {
       "image": "market_scene_0119.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2322,8 +3117,10 @@
     {
       "image": "market_scene_0120.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2332,8 +3129,10 @@
     {
       "image": "market_scene_0121.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2342,8 +3141,10 @@
     {
       "image": "market_scene_0122.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2352,8 +3153,10 @@
     {
       "image": "market_scene_0123.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2362,8 +3165,10 @@
     {
       "image": "market_scene_0124.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2372,8 +3177,10 @@
     {
       "image": "market_scene_0125.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2382,8 +3189,10 @@
     {
       "image": "market_scene_0126.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2392,8 +3201,10 @@
     {
       "image": "market_scene_0127.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2402,8 +3213,10 @@
     {
       "image": "market_scene_0128.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2412,8 +3225,10 @@
     {
       "image": "market_scene_0129.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2422,8 +3237,10 @@
     {
       "image": "market_scene_0130.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2432,8 +3249,10 @@
     {
       "image": "market_scene_0131.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2442,8 +3261,10 @@
     {
       "image": "market_scene_0132.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2452,8 +3273,10 @@
     {
       "image": "market_scene_0133.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2462,8 +3285,10 @@
     {
       "image": "market_scene_0134.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2472,8 +3297,10 @@
     {
       "image": "market_scene_0135.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2482,8 +3309,10 @@
     {
       "image": "market_scene_0136.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2492,8 +3321,10 @@
     {
       "image": "market_scene_0137.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2502,8 +3333,10 @@
     {
       "image": "market_scene_0138.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2512,8 +3345,10 @@
     {
       "image": "market_scene_0139.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2522,8 +3357,10 @@
     {
       "image": "market_scene_0140.png",
       "prefix": "market_scene",
-      "label_count": 3,
+      "label_count": 5,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "item_name_box",
         "price_box"
@@ -2532,8 +3369,10 @@
     {
       "image": "market_scene_0141.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2543,8 +3382,10 @@
     {
       "image": "market_scene_0142.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2554,8 +3395,10 @@
     {
       "image": "market_scene_0143.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2565,8 +3408,10 @@
     {
       "image": "market_scene_0144.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2576,8 +3421,10 @@
     {
       "image": "market_scene_0145.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2587,8 +3434,10 @@
     {
       "image": "market_scene_0146.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2598,8 +3447,10 @@
     {
       "image": "market_scene_0147.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2609,8 +3460,10 @@
     {
       "image": "market_scene_0148.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2620,8 +3473,10 @@
     {
       "image": "market_scene_0149.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2631,8 +3486,10 @@
     {
       "image": "market_scene_0150.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2642,8 +3499,10 @@
     {
       "image": "market_scene_0151.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2653,8 +3512,10 @@
     {
       "image": "market_scene_0152.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2664,8 +3525,10 @@
     {
       "image": "market_scene_0153.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2675,8 +3538,10 @@
     {
       "image": "market_scene_0154.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2686,8 +3551,10 @@
     {
       "image": "market_scene_0155.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2697,8 +3564,10 @@
     {
       "image": "market_scene_0156.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2708,8 +3577,10 @@
     {
       "image": "market_scene_0157.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2719,8 +3590,10 @@
     {
       "image": "market_scene_0158.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2730,8 +3603,10 @@
     {
       "image": "market_scene_0159.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2741,8 +3616,10 @@
     {
       "image": "market_scene_0160.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2752,8 +3629,10 @@
     {
       "image": "market_scene_0161.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2763,8 +3642,10 @@
     {
       "image": "market_scene_0162.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2774,8 +3655,10 @@
     {
       "image": "market_scene_0163.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2785,8 +3668,10 @@
     {
       "image": "market_scene_0164.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2796,8 +3681,10 @@
     {
       "image": "market_scene_0165.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2807,8 +3694,10 @@
     {
       "image": "market_scene_0166.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2818,8 +3707,10 @@
     {
       "image": "market_scene_0167.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2829,8 +3720,10 @@
     {
       "image": "market_scene_0168.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2840,8 +3733,10 @@
     {
       "image": "market_scene_0169.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2851,8 +3746,10 @@
     {
       "image": "market_scene_0170.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2862,8 +3759,10 @@
     {
       "image": "market_scene_0171.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2873,8 +3772,10 @@
     {
       "image": "market_scene_0172.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2884,8 +3785,10 @@
     {
       "image": "market_scene_0173.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2895,8 +3798,10 @@
     {
       "image": "market_scene_0174.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2906,8 +3811,10 @@
     {
       "image": "market_scene_0175.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2917,8 +3824,10 @@
     {
       "image": "market_scene_0176.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2928,8 +3837,10 @@
     {
       "image": "market_scene_0177.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2939,8 +3850,10 @@
     {
       "image": "market_scene_0178.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2950,8 +3863,10 @@
     {
       "image": "market_scene_0179.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2961,8 +3876,10 @@
     {
       "image": "market_scene_0180.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2972,8 +3889,10 @@
     {
       "image": "market_scene_0181.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2983,8 +3902,10 @@
     {
       "image": "market_scene_0182.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -2994,8 +3915,10 @@
     {
       "image": "market_scene_0183.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3005,8 +3928,10 @@
     {
       "image": "market_scene_0184.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3016,8 +3941,10 @@
     {
       "image": "market_scene_0185.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3027,8 +3954,10 @@
     {
       "image": "market_scene_0186.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3038,8 +3967,10 @@
     {
       "image": "market_scene_0187.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3049,8 +3980,10 @@
     {
       "image": "market_scene_0188.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3060,8 +3993,10 @@
     {
       "image": "market_scene_0189.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3071,8 +4006,10 @@
     {
       "image": "market_scene_0190.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3082,8 +4019,10 @@
     {
       "image": "market_scene_0191.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3093,8 +4032,10 @@
     {
       "image": "market_scene_0192.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3104,8 +4045,10 @@
     {
       "image": "market_scene_0193.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3115,8 +4058,10 @@
     {
       "image": "market_scene_0194.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3126,8 +4071,10 @@
     {
       "image": "market_scene_0195.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3137,8 +4084,10 @@
     {
       "image": "market_scene_0196.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3148,8 +4097,10 @@
     {
       "image": "market_scene_0197.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3159,8 +4110,10 @@
     {
       "image": "market_scene_0198.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3170,8 +4123,10 @@
     {
       "image": "market_scene_0199.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3181,8 +4136,10 @@
     {
       "image": "market_scene_0200.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3192,8 +4149,10 @@
     {
       "image": "market_scene_0201.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3203,8 +4162,10 @@
     {
       "image": "market_scene_0202.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3214,8 +4175,10 @@
     {
       "image": "market_scene_0203.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3225,8 +4188,10 @@
     {
       "image": "market_scene_0204.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3236,8 +4201,10 @@
     {
       "image": "market_scene_0205.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3247,8 +4214,10 @@
     {
       "image": "market_scene_0206.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3258,8 +4227,10 @@
     {
       "image": "market_scene_0207.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3269,8 +4240,10 @@
     {
       "image": "market_scene_0208.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3280,8 +4253,10 @@
     {
       "image": "market_scene_0209.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3291,8 +4266,10 @@
     {
       "image": "market_scene_0210.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3302,8 +4279,10 @@
     {
       "image": "market_scene_0211.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3313,8 +4292,10 @@
     {
       "image": "market_scene_0212.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3324,8 +4305,10 @@
     {
       "image": "market_scene_0213.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3335,8 +4318,10 @@
     {
       "image": "market_scene_0214.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3346,8 +4331,10 @@
     {
       "image": "market_scene_0215.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3357,8 +4344,10 @@
     {
       "image": "market_scene_0216.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3368,8 +4357,10 @@
     {
       "image": "market_scene_0217.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3379,8 +4370,10 @@
     {
       "image": "market_scene_0218.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3390,8 +4383,10 @@
     {
       "image": "market_scene_0219.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3401,8 +4396,10 @@
     {
       "image": "market_scene_0220.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3412,8 +4409,10 @@
     {
       "image": "market_scene_0221.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3423,8 +4422,10 @@
     {
       "image": "market_scene_0222.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3434,8 +4435,10 @@
     {
       "image": "market_scene_0223.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3445,8 +4448,10 @@
     {
       "image": "market_scene_0224.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3456,8 +4461,10 @@
     {
       "image": "market_scene_0225.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3467,8 +4474,10 @@
     {
       "image": "market_scene_0226.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3478,8 +4487,10 @@
     {
       "image": "market_scene_0227.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3489,8 +4500,10 @@
     {
       "image": "market_scene_0228.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3500,8 +4513,10 @@
     {
       "image": "market_scene_0229.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3511,8 +4526,10 @@
     {
       "image": "market_scene_0230.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3522,8 +4539,10 @@
     {
       "image": "market_scene_0231.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3533,8 +4552,10 @@
     {
       "image": "market_scene_0232.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3544,8 +4565,10 @@
     {
       "image": "market_scene_0233.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3555,8 +4578,10 @@
     {
       "image": "market_scene_0234.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3566,8 +4591,10 @@
     {
       "image": "market_scene_0235.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3577,8 +4604,10 @@
     {
       "image": "market_scene_0236.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3588,8 +4617,10 @@
     {
       "image": "market_scene_0237.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3599,8 +4630,10 @@
     {
       "image": "market_scene_0238.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3610,8 +4643,10 @@
     {
       "image": "market_scene_0239.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3621,8 +4656,10 @@
     {
       "image": "market_scene_0240.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3632,8 +4669,10 @@
     {
       "image": "market_scene_0241.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3643,8 +4682,10 @@
     {
       "image": "market_scene_0242.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3654,8 +4695,10 @@
     {
       "image": "market_scene_0243.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3665,8 +4708,10 @@
     {
       "image": "market_scene_0244.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3676,8 +4721,10 @@
     {
       "image": "market_scene_0245.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3687,8 +4734,10 @@
     {
       "image": "market_scene_0246.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3698,8 +4747,10 @@
     {
       "image": "market_scene_0247.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3709,8 +4760,10 @@
     {
       "image": "market_scene_0248.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3720,8 +4773,10 @@
     {
       "image": "market_scene_0249.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3731,8 +4786,10 @@
     {
       "image": "market_scene_0250.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3742,8 +4799,10 @@
     {
       "image": "market_scene_0251.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3753,8 +4812,10 @@
     {
       "image": "market_scene_0252.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3764,8 +4825,10 @@
     {
       "image": "market_scene_0253.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3775,8 +4838,10 @@
     {
       "image": "market_scene_0254.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3786,8 +4851,10 @@
     {
       "image": "market_scene_0255.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",
@@ -3797,8 +4864,10 @@
     {
       "image": "market_scene_0256.png",
       "prefix": "market_scene",
-      "label_count": 4,
+      "label_count": 6,
       "classes": [
+        "market_on",
+        "buy_tab",
         "ammo_menu",
         "category_9x19mm",
         "item_name_box",

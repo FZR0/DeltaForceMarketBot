@@ -13,10 +13,11 @@ $classesPath = Join-Path $datasetRoot "classes.txt"
 $predefinedClassesPath = Join-Path $datasetRoot "predefined_classes.txt"
 
 $sourceMappings = @(
-    @{ Source = "img\market_entry"; Prefix = "market_entry"; Purpose = "主畫面上方可見交易所" },
-    @{ Source = "img\market_idle"; Prefix = "market_idle"; Purpose = "已進交易所但還沒切購買" },
-    @{ Source = "img\market_scene"; Prefix = "market_scene"; Purpose = "購買頁、左側類別與右側商品資訊" },
-    @{ Source = "img\inventory_full"; Prefix = "inventory_full"; Purpose = "倉庫已滿畫面" }
+    @{ Source = "img\market_entry"; Prefix = "market_entry"; Purpose = "Top-level market entry screenshots" },
+    @{ Source = "img\market_idle"; Prefix = "market_idle"; Purpose = "Market page screenshots before the buy tab is active" },
+    @{ Source = "img\market_scene"; Prefix = "market_scene"; Purpose = "General market scenes with tabs, categories, and item panels" },
+    @{ Source = "img\inventory_full"; Prefix = "inventory_full"; Purpose = "Inventory full dialog screenshots" },
+    @{ Source = "img\inventory_screen"; Prefix = "inventory_screen"; Purpose = "Inventory screen screenshots including weapon, equipment, and collection boxes" }
 )
 
 $classes = @(
@@ -27,7 +28,8 @@ $classes = @(
     "inventory_full",
     "category_9x19mm",
     "item_name_box",
-    "price_box"
+    "price_box",
+    "inventory_screen"
 )
 
 New-Item -ItemType Directory -Path $datasetRoot -Force | Out-Null
@@ -63,6 +65,7 @@ foreach ($mapping in $sourceMappings) {
             imported_name = $destinationName
             imported_path = $destinationPath
         }
+
         $index += 1
         $totalImported += 1
     }

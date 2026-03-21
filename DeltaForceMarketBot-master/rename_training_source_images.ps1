@@ -11,7 +11,8 @@ $folderMappings = @(
     @{ Folder = "market_entry"; Prefix = "market_entry" },
     @{ Folder = "market_idle"; Prefix = "market_idle" },
     @{ Folder = "market_scene"; Prefix = "market_scene" },
-    @{ Folder = "inventory_full"; Prefix = "inventory_full" }
+    @{ Folder = "inventory_full"; Prefix = "inventory_full" },
+    @{ Folder = "inventory_screen"; Prefix = "inventory_screen" }
 )
 
 $manifest = @()

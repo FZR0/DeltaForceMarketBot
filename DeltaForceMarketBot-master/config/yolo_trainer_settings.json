@@ -1,0 +1,14 @@
+{
+  "dataset_root": "C:\\Users\\Rya93\\OneDrive\\桌面\\DeltaForceMarketBot-master\\DeltaForceMarketBot-master\\datasets\\delta_force_market",
+  "class_names": "market_entry, market_on, buy_tab, ammo_menu, inventory_full, category_9x19mm, item_name_box, price_box, inventory_screen",
+  "base_model": "yolov8n.pt",
+  "epochs": "100",
+  "imgsz": "640",
+  "batch": "8",
+  "workers": "0",
+  "device": "",
+  "project": "C:\\Users\\Rya93\\OneDrive\\桌面\\DeltaForceMarketBot-master\\DeltaForceMarketBot-master\\runs\\yolo",
+  "run_name": "",
+  "val_ratio": "0.2",
+  "output_model": "C:\\Users\\Rya93\\OneDrive\\桌面\\DeltaForceMarketBot-master\\DeltaForceMarketBot-master\\models\\delta_force_market_best.pt"
+}
