@@ -1,0 +1,282 @@
+{
+    "ai_mode_enabled": false,
+    "windows_resize": [
+        1920,
+        1080
+    ],
+    "strict_window_title": "Garena Delta Force",
+    "window_titles": [
+        "Garena Delta Force"
+    ],
+    "ocr_languages": [
+        "chi_tra+eng",
+        "chi_sim+eng",
+        "eng"
+    ],
+    "item_match_threshold": 0.95,
+    "retry_delay_seconds": 3,
+    "ai_regions": {
+        "market_header_region": {
+            "window": {
+                "left": 0.58,
+                "top": 0.015,
+                "width": 0.34,
+                "height": 0.12
+            },
+            "borderless_window": {
+                "left": 0.58,
+                "top": 0.015,
+                "width": 0.34,
+                "height": 0.12
+            }
+        },
+        "top_navigation_region": {
+            "window": {
+                "left": 0.015,
+                "top": 0.0,
+                "width": 0.94,
+                "height": 0.1
+            },
+            "borderless_window": {
+                "left": 0.015,
+                "top": 0.0,
+                "width": 0.94,
+                "height": 0.1
+            }
+        },
+        "left_category_region": {
+            "window": {
+                "left": 0.015,
+                "top": 0.14,
+                "width": 0.24,
+                "height": 0.8
+            },
+            "borderless_window": {
+                "left": 0.015,
+                "top": 0.12,
+                "width": 0.24,
+                "height": 0.82
+            }
+        }
+    },
+    "ai_text_thresholds": {
+        "market_text": 0.72,
+        "category_text": 0.76,
+        "market_tab_text": 0.82
+    },
+    "market_entry_img_candidates": [
+        "img/jiaoyisuo_garena.png",
+        "img/jiaoyisuo_tab.png",
+        "img/jiaoyihang.png"
+    ],
+    "position_mapping": {
+        "1-1": [
+            0.3,
+            0.2
+        ],
+        "1-2": [
+            0.6,
+            0.2
+        ],
+        "1-3": [
+            0.8,
+            0.2
+        ],
+        "2-1": [
+            0.3,
+            0.35
+        ],
+        "2-2": [
+            0.6,
+            0.35
+        ],
+        "2-3": [
+            0.8,
+            0.35
+        ],
+        "3-1": [
+            0.3,
+            0.5
+        ],
+        "3-2": [
+            0.6,
+            0.5
+        ],
+        "3-3": [
+            0.8,
+            0.5
+        ],
+        "4-1": [
+            0.3,
+            0.65
+        ],
+        "4-2": [
+            0.6,
+            0.65
+        ],
+        "4-3": [
+            0.8,
+            0.65
+        ],
+        "5-1": [
+            0.3,
+            0.8
+        ],
+        "5-2": [
+            0.6,
+            0.8
+        ],
+        "5-3": [
+            0.8,
+            0.8
+        ],
+        "6-1": [
+            0.3,
+            0.9
+        ],
+        "6-2": [
+            0.6,
+            0.9
+        ],
+        "6-3": [
+            0.8,
+            0.9
+        ]
+    },
+    "item_name_region": {
+        "window": {
+            "left": 0.758,
+            "top": 0.165,
+            "width": 0.17,
+            "height": 0.035
+        },
+        "borderless_window": {
+            "left": 0.768,
+            "top": 0.145,
+            "width": 0.17,
+            "height": 0.035
+        }
+    },
+    "item_price_region": {
+        "window": {
+            "left": 0.165,
+            "top": 0.175,
+            "width": 0.08,
+            "height": 0.04
+        },
+        "borderless_window": {
+            "left": 0.153,
+            "top": 0.153,
+            "width": 0.08,
+            "height": 0.04
+        }
+    },
+    "buy_button_position": {
+        "key_card": {
+            "window": {
+                "high": [
+                    0.8948,
+                    0.772
+                ],
+                "medium": [
+                    0.8365,
+                    0.772
+                ],
+                "low": [
+                    0.7835,
+                    0.772
+                ],
+                "buy": [
+                    0.85,
+                    0.85
+                ]
+            },
+            "borderless_window": {
+                "high": [
+                    0.91,
+                    0.772
+                ],
+                "medium": [
+                    0.85,
+                    0.772
+                ],
+                "low": [
+                    0.7935,
+                    0.772
+                ],
+                "buy": [
+                    0.85,
+                    0.85
+                ]
+            }
+        },
+        "bullet": {
+            "window": {
+                "high": [
+                    0.8948,
+                    0.72
+                ],
+                "medium": [
+                    0.8365,
+                    0.72
+                ],
+                "low": [
+                    0.7865,
+                    0.72
+                ],
+                "buy": [
+                    0.85,
+                    0.8
+                ]
+            },
+            "borderless_window": {
+                "high": [
+                    0.91,
+                    0.72
+                ],
+                "medium": [
+                    0.8493,
+                    0.72
+                ],
+                "low": [
+                    0.7975,
+                    0.72
+                ],
+                "buy": [
+                    0.85,
+                    0.8
+                ]
+            }
+        }
+    },
+    "one_time_buy_num_mapping": {
+        "key_card": {
+            "low": 1,
+            "medium": 2,
+            "high": 3
+        },
+        "bullet": {
+            "low": 10,
+            "medium": 100,
+            "high": 200
+        }
+    },
+    "name_cn_mapping": {
+        "chang_gong_xi_gu": "?踹極皞芾健",
+        "ling_hao_da_ba": "?嗅憭批?",
+        "hang_tian_ji_di": "?芸予?箏",
+        "ba_ke_shi": "撌游?隞"
+    },
+    "menu_button_img_path_mapping": {
+        "yaoshi": "img/yaoshi.png",
+        "danyao": "img/danyao.png",
+        "jiaoyihang": "img/jiaoyisuo_tab.png",
+        "buy_menu": "img/buy_menu.png",
+        "market_on": "img/market_on.png",
+        "buy_succeed": "img/buy_succeed.png",
+        "buy_failed": "img/buy_failed.png",
+        "full": "img/full.png"
+    },
+    "max_time_per": 600,
+    "max_premium_percent": "10%"
+}

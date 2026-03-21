@@ -1,0 +1,8 @@
+﻿market_entry
+market_on
+buy_tab
+ammo_menu
+inventory_full
+category_9x19mm
+item_name_box
+price_box
